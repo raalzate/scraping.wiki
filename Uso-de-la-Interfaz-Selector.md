@@ -1,4 +1,4 @@
-Un selector es un función que permite consumir el elemento extraído por el scraping, un selector es el encargado en muchas de las ocaciones de acumular la respuesta requerida, por ese motivo el método de la interfaz recibe como argumento el label o tag, el estado del modelo y elemento.
+Un selector es una función que permite consumir el elemento extraído por el Scraping, un selector es el encargado en muchas de las ocasiones de acumular la respuesta requerida, por ese motivo el método de la interfaz recibe como argumento el label o tag, el estado del modelo y elemento.
 
 ```java
 
@@ -67,3 +67,9 @@ public class TextSelector implements Selector<Element> {
     }
 }
 ```
+
+**Model State**
+
+Para acumular respuesta y alterar los estados del scraping es requerido el ModelState, esta clase se carga en memora para poder ser alterada. 
+
+Ver mas [Ejemplo-del-Model-State](aquí) acerca del **ModelState**.
