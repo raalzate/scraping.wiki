@@ -17,7 +17,7 @@ public interface Selector<E extends Element> {
 public class HtmlSelector implements Selector<Element> {
     @Override
     public void accept(String label, ModelState modelState, Element element) {
-        modelState.setStateModel(null)
+        modelState.setMetaModel(null)
                 .putExtra(label, element.html());
     }
 }
@@ -34,7 +34,7 @@ public class ListHtmlSelector implements Selector<Element> {
                 .map(Element::html)
                 .collect(Collectors.toList());
 
-        modelState.setStateModel(null)
+        modelState.setMetaModel(null)
                 .putExtra(label, result);
     }
 }
@@ -51,7 +51,7 @@ public class ListTextSelector implements Selector<Element> {
                 .map(Element::text)
                 .collect(Collectors.toList());
 
-        modelState.setStateModel(null)
+        modelState.setMetaModel(null)
                 .putExtra(label, result);
     }
 }
@@ -62,7 +62,7 @@ public class ListTextSelector implements Selector<Element> {
 public class TextSelector implements Selector<Element> {
     @Override
     public void accept(String label, ModelState modelState, Element element) {
-        modelState.setStateModel(null)
+        modelState.setMetaModel(null)
                 .putExtra(label, element.text());
     }
 }
