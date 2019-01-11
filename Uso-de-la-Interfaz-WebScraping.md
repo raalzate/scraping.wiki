@@ -55,5 +55,9 @@ public Extractors build(ModelState modelState) {
                 .build();
  }
 ```
-
 Para entender mas, revisar la documentación del [Extractos Class](Ejemplo-del-Extractors-Class)
+
+**Adaptadores**
+
+Los adaptadores son requerido para poder generar un mecanismo de conexión con la pagina que se requiere hacer Scraping, existe dos adaptadores para poder realizar el scraper. Los adaptadores implementan la interfaz (DocumentPort)[Uso-de-la-Interfaz-DocumentPort], esta interfaz genera el protocolo para la conexión, ejecución y parse del Documento HTML. 
+
