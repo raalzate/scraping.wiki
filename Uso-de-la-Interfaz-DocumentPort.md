@@ -8,7 +8,9 @@ public interface DocumentPort {
 }
 ```
 
-**EJEMPLO DE USO**
+**EJEMPLO DE USO ADAPTADOR**
+
+Este adaptador es mas ligero para poder realizar la conexión con el recurso, tiene una limitante para una pagina SPA, dado que el contenido se renderiza a través del Javascript. 
 
 ```java
 public class JSoupAdapter implements DocumentPort {
@@ -48,6 +50,10 @@ public class JSoupAdapter implements DocumentPort {
     }
 }
 ```
+
+**ADAPTADOR PARA SPA**
+
+Este Adaptador es un poco mas pesado dado que virtualiza un Browser para poder determinar todos los recursos internos de la pagina, que este adaptador nos ayudar a renderizar contenido SPA. 
 
 ```java
 public class HtmlUnitAdapter implements DocumentPort {
