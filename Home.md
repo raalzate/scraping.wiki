@@ -37,11 +37,6 @@ Ir a los [tags](https://gitlab.techandsolve.com/techandsolve_arquetipos/scraping
 2. Confirma tus cambios: `git commit -am 'Agrega alguna característica'
 3. Empuje a la rama: `git push origin feature/my-feat`
 4. Presentar una Merge Requests
-
- 
-## Historia
- 
-Versión 1.2 (2019-01-09) - Ajustes en los comandos
  
 ## Créditos
  
