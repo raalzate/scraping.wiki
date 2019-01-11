@@ -72,4 +72,4 @@ public class TextSelector implements Selector<Element> {
 
 Para acumular respuesta y alterar los estados del scraping es requerido el ModelState, esta clase se carga en memora para poder ser alterada. 
 
-Ver mas [Ejemplo-del-Model-State](aquí) acerca del **ModelState**.
+Ver mas [aquí](Ejemplo-del-Model-State) acerca del **ModelState**.
