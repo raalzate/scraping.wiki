@@ -41,4 +41,4 @@ Existen 4 formas para ejecutar los Web Scraping:
 
 **Web Scraping**
 
-Existe dos tipos de Scraping uno sin autenticación y otro sin autenticación. Ver mas detalle [aquí](Uso-de-la-Interfaz-WebScraping). 
+Existe dos tipos de Scraping uno sin autenticación y otro con autenticación. Ver mas detalle [aquí](Uso-de-la-Interfaz-WebScraping). 
