@@ -7,7 +7,7 @@ Extractors.builder(jSoupAdapter) // Adaptador que tiene el puerto para poder rea
                 .build() // el constructor de los pasos
 ```  
 
-**OTRO EJEMPLO SIN UNSAR LOS LABEL DE META MODELO**
+**OTRO EJEMPLO SIN USAR LOS LABELS DE META MODELO**
 
 Este ejemplo no requiere tener un flujo de pasos, solo realiza la extracción.
 
@@ -42,14 +42,16 @@ public Extractors build(ModelState modelState) {
 **IMPORTANTE**: El estado del modelo trabaja como un memento entre steps, donde se acumula datos o resultados del scraping, en el ejemplo  ``` modelState1.getExtra().put(label, listTitle) ```, estamos guardando una llave según el label y el valor con el resultado esperado.
 
 
-
 **El Builder tiene los siguientes métodos:**
 
 | Método  | Descripción |
 | ------------- | ------------- |
-| setState(:ModelState)  | define el [modelo de estados](8.-Ejemplo-del-Model-State) requiere para poder guardar los valores entre los steps  |
-| step(:String,:Selector<Element>)  | el label del [metadata.json](7.-Ejemplo-de-la-Meta-Data)  y el [selector](4.-Uso-de-la-Interfaz-Selector)  |
-| step(:String)  | el label del [metadata.json](7.-Ejemplo-de-la-Meta-Data) y el [selector](4.-Uso-de-la-Interfaz-Selector) por defecto |
-| buildExtractor(:String,:Selector<Element>)  | un label y el [selector](4.-Uso-de-la-Interfaz-Selector) (y realiza la construcción)|
+| setState(:ModelState)  | define el [modelo de estados](Ejemplo-del-Model-State) requiere para poder guardar los valores entre los steps  |
+| step(:String,:Selector<Element>)  | el label del [metadata.json](Ejemplo-de-la-Meta-Data)  y el [selector](4.-Uso-de-la-Interfaz-Selector)  |
+| step(:String)  | el label del [metadata.json](Ejemplo-de-la-Meta-Data) y el [selector](Uso-de-la-Interfaz-Selector) por defecto |
+| buildExtractor(:String,:Selector<Element>)  | un label y el [selector](Uso-de-la-Interfaz-Selector) (y realiza la construcción)|
 | build()  | realiza la construcción  |
 
+**Selectores**
+
+Los selectores son requeridos para poder seleccionar el contenido del documento, revisar los selectores en [aquí](Uso-de-la-Interfaz-Selector)
