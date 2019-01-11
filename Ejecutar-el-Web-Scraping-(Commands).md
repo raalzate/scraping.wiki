@@ -39,6 +39,6 @@ Existen 4 formas para ejecutar los Web Scraping:
  //Los métodos con MetaModel no influye las configuraciones del constructores con valores
 ```
 
-## Web Scraping ##
+**Web Scraping**
 
 Existe dos tipos de Scraping uno sin autenticación y otro sin autenticación. Ver mas detalle [aquí](Uso-de-la-Interfaz-WebScraping). 
