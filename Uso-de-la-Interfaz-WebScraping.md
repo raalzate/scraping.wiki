@@ -1,4 +1,4 @@
-Esta interfaz tiene como objetivo definir los pasos para la extracción, estos pasos se debe definir a travez del archivo JSON o puede ser destinado para que un comando con modelo definido lo pueda ejecutar sin necesidad de un archivo externo. A su vez recibe como argumento un estado del modelo, este tiene dos propósitos, alterar el modelo y acumular información en un mapa (extras). 
+Esta interfaz tiene como objetivo definir los pasos para la extracción, estos pasos se debe definir a través del archivo JSON o puede ser destinado para que un comando con modelo definido lo pueda ejecutar sin necesidad de un archivo externo. A su vez recibe como argumento un estado del modelo, este tiene dos propósitos, alterar el modelo y acumular información en un mapa (extras). 
 
 **Sin autenticación** 
 
@@ -28,6 +28,18 @@ public interface AuthWebScraping extends WebScraping {
 
 En ambos casos es necesario hacer el build. 
 
+**EJEMPLO DE USO PARA EL METODO getLoginScraper**
+
+El **LoginScraper** es una abstracción a cualquier login que se requiera, el login debe ser un mecanismo que manipule la pagina, enviando eventos a la pantalla para poder realizar login e inicio de sesión.  
+
+
+```java
+public interface LoginScraper {
+    void login();
+    void logout();
+}
+```
+
 **EJEMPLO DE USO PARA EL METODO BUILD**
 
 ```java  
@@ -45,7 +57,3 @@ public Extractors build(ModelState modelState) {
 ```
 
 Para entender mas, revisar la documentación del [Extractos Class](Ejemplo-del-Extractors-Class)
-
-**EJEMPLO DE USO PARA EL METODO getLoginScraper**
-
-El LoginScraper es una abstracción a cualquier login que se requiera, el login debe ser un mecanismo que manipule la pagina, enviando eventos a la pantalla para poder realizar login e inicio de sesión.  
