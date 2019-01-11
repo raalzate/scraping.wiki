@@ -18,4 +18,6 @@ modelState.setMetaModel(null)
 | setMetaModel(:MetaModel)| el meta modelo que se ejecuta |
 | setMetaModel(:MetaModel).putExtra(:String,:Object)| clave-valor para guardar  |
 | getExtra(): Map| objecto clave-valor|
+| getExtra().put(:String,:Object)| para agregar o alterar un extra|
+
 
